@@ -9,7 +9,7 @@ Many features are not yet implemented. See the [Roadmap](Roadmap) for the curren
 [User's Guide](User's Guide).
 
 ## Extending SuperSLiM
-[Write your own SectionLayoutManager](SectionLayoutManagerGuide).
+[Write your own SectionLayoutManager](Section Layout Manager Reference).
 
 ## Contributing
 Please read the [Developer Guide](DeveloperGuide) first.
