@@ -6,7 +6,7 @@ Many features are not yet implemented. See the [Roadmap](Roadmap) for the curren
 
 # Documentation
 ## Usage
-[User's Guide](UserGuide).
+[User's Guide](User's Guide).
 
 ## Extending SuperSLiM
 [Write your own SectionLayoutManager](SectionLayoutManagerGuide).
