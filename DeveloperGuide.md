@@ -1,6 +1,3 @@
-# Developer Guide
-A reference on how to get started hacking on SuperSLiM, and how the project is organised.
-
 ## Git
 ### Pull Requests
 It is expected that a pull request will be constrained to a specific feature or bug in the tracker. The request must reference the issue # in order to be accepted. Submissions must compile when merged against HEAD on master.
