@@ -1,0 +1,15 @@
+Welcome to the SuperSLiM wiki!
+
+# Project Status
+*Early Development*
+Many features are not yet implemented. See the [Roadmap](Roadmap) for the current development focus and overall future of SuperSLiM.
+
+# Documentation
+## Usage
+[User's Guide](UserGuide).
+
+## Extending SuperSLiM
+[Write your own SectionLayoutManager](SectionLayoutManagerGuide).
+
+## Contributing
+Please read the [Developer Guide](DeveloperGuide) first.
