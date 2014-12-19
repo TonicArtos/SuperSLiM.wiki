@@ -33,7 +33,7 @@ Options are one of;
 
 ### Optional
 #### slm_headerStartMargin
-*enum|dimension*  
+*enum | dimension*  
 The header start margin is the area alloted only for headers on the start side of the section. A start aligned header will align to the section edge of the start margin and overflow off the start side of the RecyclerView if it is too large..  
 Options are one of;  
 **match_header** - Match the margin size to the header size.  
