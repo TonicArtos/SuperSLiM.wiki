@@ -43,4 +43,4 @@ Options are one of;
 *enum | dimension*  
 The header end margin is the area alloted only for headers on the end side of the section. An end aligned header will align to the section edge of the header margin and overflow off the end side of the RecyclerView if it is too large.  
 **match_header** - Match the margin size to the header size.  
-**dimension** - A dimesion value such as 32 dips.  
+**dimension** - A dimension value such as 32 dips.  
