@@ -6,9 +6,9 @@
 # Further reading
 ## Section layout managers
 ### [Linear](Linear Section Layout Manager)
-A linear layout of content items. 
+A ListView like linear layout of content items. 
 ### [Grid](Grid Section Layout Manager)
-Not yet implemented.
+A GridView like layout of items in a vertical grid.
 ### [Staggered Grid](Staggered Grid Section Layout Manager)
 Not yet implemented.
 ## Customising behaviour
