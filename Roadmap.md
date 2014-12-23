@@ -1,12 +1,13 @@
 ## Now
 *Things here are a high priority.*
 - Staggered grid section layout.
+- [Simplify API](New Section Management) for sections.
 
 ## At some time
 *Basically a bunch of good ideas. Submit feature requests to the bug tracker to get things in here.*
 - Header view notification when stickied.
 - Enhancements for dataset changes.
-Mostly animations but there may need to be API changes for SectionLayoutManagers.
+This is the pre- and post- layout passes and will require API changes for SectionLayoutManagers.
 
 **Selection support**
 - API for section layout manager selection support.
