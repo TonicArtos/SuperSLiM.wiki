@@ -1,7 +1,7 @@
 Welcome to the SuperSLiM wiki!
 
 # Project Status
-*Early Development*  
+*In Early Development*  
 [Version History](Version History)  
 Many features are not yet implemented. See the [Roadmap](Roadmap) for the current development focus and overall future of SuperSLiM.
 
