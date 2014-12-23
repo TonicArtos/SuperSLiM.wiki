@@ -4,7 +4,7 @@ Changes are listed on day they were made publicly available after the last tagge
 
 ## HEAD
 **22-12-2014**
-- Fixed package name - is now com.tonicartos.superslim
+- Fixed package name to com.tonicartos.superslim
 - Grid section layout.
 - Scrollbar support.
 - Smooth scroll to position.
