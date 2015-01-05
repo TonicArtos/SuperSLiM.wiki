@@ -28,8 +28,8 @@ Options are one of;
 **inline** - Position header above the section.  
 **start** - Position the header to the start side of the section (for left to right languages this is the left side).  
 **end** - Position the header to the end side of the section.  
-**overlay_start** - Position the header to the start side of the section, over the top of the section contents.  
-**overlay_end** - Position the header to the end side of the section, over the top of the section contents.  
+**overlay_start** - Position the header to the start side of the RecyclerView, over the top of the section contents.  
+**overlay_end** - Position the header to the end side of the RecyclerView, over the top of the section contents.  
 
 ### Optional
 #### slm_headerStartMargin
