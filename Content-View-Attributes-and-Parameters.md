@@ -34,13 +34,13 @@ Options are one of;
 ### Optional
 #### slm_headerStartMargin
 *enum | dimension*  
-The header start margin is the area alloted only for headers on the start side of the section. A start aligned header will align to the section edge of the start margin and overflow off the start side of the RecyclerView if it is too large..  
+The header start margin is the area allotted only for headers on the start side of the section. A start aligned header will align to the section edge of the start margin and overflow off the start side of the RecyclerView if it is too large..  
 Options are one of;  
 **match_header** - Match the margin size to the header size.  
 **dimension** - A dimension value such as 32dips.  
 
 #### slm_headerEndMargin
 *enum | dimension*  
-The header end margin is the area alloted only for headers on the end side of the section. An end aligned header will align to the section edge of the header margin and overflow off the end side of the RecyclerView if it is too large.  
+The header end margin is the area allotted only for headers on the end side of the section. An end aligned header will align to the section edge of the header margin and overflow off the end side of the RecyclerView if it is too large.  
 **match_header** - Match the margin size to the header size.  
 **dimension** - A dimension value such as 32 dips.  
