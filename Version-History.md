@@ -1,8 +1,11 @@
-Refer to the commit log for a detailed changelog. This document gives a high level overview of the changesmade in each version released.
+Refer to the commit log for a detailed change-log. This document gives a high level overview of the changes made in each version released.
 
 Changes are listed on day they were made publicly available after the last tagged version. It can be read that anything below a tag title are the changes included in that tag.
 
 ## HEAD
+**08-01-2015**
+- Support back to API 14 in library and example.
+
 **22-12-2014**
 - Fixed package name to com.tonicartos.superslim
 - Grid section layout.
