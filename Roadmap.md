@@ -2,6 +2,7 @@
 *Things here are a high priority.*
 - Staggered grid section layout.
 - [Simplify API](New Section Management) for sections.
+- Scroll indicator support.
 
 ## At some time
 *Basically a bunch of good ideas. Submit feature requests to the bug tracker to get things in here.*
