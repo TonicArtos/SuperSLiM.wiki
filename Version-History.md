@@ -3,6 +3,9 @@ Refer to the commit log for a detailed change-log. This document gives a high le
 Changes are listed on day they were made publicly available after the last tagged version. It can be read that anything below a tag title are the changes included in that tag.
 
 ## HEAD
+**10-02-2015**
+- Consolidation of header display configuration into slm_headerDisplay attribute using flags.
+
 **08-01-2015**
 - Support back to API 14 in library and example.
 
