@@ -10,26 +10,21 @@ The section to which the view belongs. It is expected for section numbers to be 
 *integer*  
 Adapter position of the first view in the section. This is often a header view, and is the only valid location for a header view in a section.
 
-### Optional
-#### slm_isSticky
-*boolean*  
-Indicate if the view is sticky. Typically used only for headers, but some SectionLayoutManagers may use it for sticky content items.
-
 ## Header Views
 ### Required
 #### slm_isHeader
 *boolean*  
 Indicate if the view is a header. If it is a header it must be the first view of its section.
 
-#### slm_alignHeader
-*enum*  
-How to position the header relative to its associated section.  
-Options are one of;  
+#### slm_headerDisplay
+*flag*  
+Configuration for how to display headers.  
+Flags are;  
 **inline** - Position header above the section.  
 **start** - Position the header to the start side of the section (for left to right languages this is the left side).  
 **end** - Position the header to the end side of the section.  
-**overlay_start** - Position the header to the start side of the RecyclerView, over the top of the section contents.  
-**overlay_end** - Position the header to the end side of the RecyclerView, over the top of the section contents.  
+**overlay** - Display the header over the top of the section contents.    
+**sticky** - Sticky the header to the top of the screen if any part of its section is displayed and its normal position would place it off the screen.
 
 ### Optional
 #### slm_headerStartMargin
