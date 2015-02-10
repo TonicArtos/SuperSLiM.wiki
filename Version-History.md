@@ -4,6 +4,7 @@ Changes are listed on day they were made publicly available after the last tagge
 
 ## HEAD
 **10-02-2015**
+- Removal of scroll indicator support. Replacement will be made after changes to section layout managers.
 - Consolidation of header display configuration into slm_headerDisplay attribute using flags.
 
 **08-01-2015**
@@ -12,7 +13,7 @@ Changes are listed on day they were made publicly available after the last tagge
 **22-12-2014**
 - Fixed package name to com.tonicartos.superslim
 - Grid section layout.
-- Scrollbar support.
+- Scroll indicator support.
 - Smooth scroll to position.
 - Scroll to position.
 - Example app enhancements for the above features.
