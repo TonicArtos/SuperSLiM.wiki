@@ -3,6 +3,9 @@ Refer to the commit log for a detailed change-log. This document gives a high le
 Changes are listed on day they were made publicly available after the last tagged version. It can be read that anything below a tag title are the changes included in that tag.
 
 ## HEAD
+**11-02-2015**
+- Support for RTL layout direction.
+
 ## 0.1.0
 **10-02-2015**
 - Removal of scroll indicator support. Replacement will be made after changes to section layout managers.
