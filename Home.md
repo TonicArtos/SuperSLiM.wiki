@@ -2,7 +2,7 @@ SuperSLiM is a configurable layout manager for the RecyclerView. It provides a v
 
 # Project Status
 **v0.1.0**  
-*In Early Development*
+*In Early Development*  
 [Version History](Version History)  
 Many features are not yet implemented. See the [Roadmap](Roadmap) for the current development focus and overall future of SuperSLiM.
 
