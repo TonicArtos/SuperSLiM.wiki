@@ -14,4 +14,4 @@ Many features are not yet implemented. See the [Roadmap](Roadmap) for the curren
 [Implementing SectionLayoutManager](Section Layout Manager Reference).
 
 ## Contributing
-Please read the [Developer Guide](DeveloperGuide) first.
+Please read the [Developer's Guide](Developer's Guide) first.
