@@ -17,7 +17,6 @@ Instructions to get up and running with SuperSLiM.
 **[User's Guide](User's Guide)**  
 A summary of the functional SuperSLiM components and how to use them.
 
-## Extending
 **[Implementing SectionLayoutManager](Section Layout Manager Reference)**  
 How to go about writing your own section layout manager for a more unique interface.
 
