@@ -21,7 +21,7 @@ A summary of the functional SuperSLiM components and how to use them.
 **[Implementing SectionLayoutManager](Section Layout Manager Reference)**  
 How to go about writing your own section layout manager for a more unique interface.
 
-## Contributing
+# Contributing
 _Contributions are always welcome._
 
 To make it easier to collaborate, please read the [Developer's Guide](Developer's Guide).
