@@ -16,7 +16,7 @@ Identifier for the registered `SectionLayoutManager` for this section. The ident
 A `MissingLayoutException` will be thrown if the first view of a section does not have this attribute or `LayoutParameter` set.
 
 ----
-## Header views
+## First item view in section
 ### Optional
 #### slm_isHeader
 *boolean*  
