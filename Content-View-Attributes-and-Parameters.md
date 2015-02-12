@@ -9,9 +9,6 @@ Adapter position of the first view in the section. This is often a header view, 
 
 A `MissingFirstPositionException` will be thrown if a view does not have this attribute or `LayoutParameter` set.
 
-----
-## First item in section
-### Required
 #### slm_section_layoutId
 *integer* 
 Identifier for the registered `SectionLayoutManager` for this section. The identifier can be reused across many sections.
