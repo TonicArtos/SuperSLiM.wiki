@@ -3,6 +3,7 @@ Refer to the commit log for a detailed change-log. This document gives a high le
 Changes are listed on day they were made publicly available after the last tagged version. It can be read that anything below a tag title are the changes included in that tag.
 
 ## HEAD
+## 0.2.0
 **12-02-2015**
 - Clearer naming to better convey meaning of attributes and layout parameters and their values. [Updated documentation](../wiki/Content-View-Attributes-and-Parameters).
 - Change from using a factory to instantiate SectionLayoutManagers to registering SLMs to ids.
