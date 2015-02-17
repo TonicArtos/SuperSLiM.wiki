@@ -1,6 +1,6 @@
 # Project Status
 *In Early Development*  
-[![GitHub release](https://img.shields.io/github/release/tonicartos/superslim.svg?style=flat-square)](../../releases/latest)  [![GitHub issues](https://img.shields.io/github/issues/tonicartos/superslim.svg?style=flat-square)](../../issues)  
+[![GitHub release](https://img.shields.io/github/release/tonicartos/superslim.svg?style=flat-square)](../releases/latest)  [![GitHub issues](https://img.shields.io/github/issues/tonicartos/superslim.svg?style=flat-square)](../issues)  
 
 **[Version History](Version History)**  
 An overview of the changes made in each version released. Read the [commit log](../../commits/master) for detailed changes.  
