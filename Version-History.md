@@ -5,8 +5,8 @@ Changes are listed on day they were made publicly available after the last tagge
 ## HEAD
 ## 0.2.1
 **17-02-2015**
-- Add methods required for infinite scrolling. #22.
-- Fix extraneous creation of view holders by grid section layout manager. #15.
+- Add methods required for infinite scrolling. [#22](../issues/22).
+- Fix extraneous creation of view holders by grid section layout manager. [#15](../issues/15).
 
 ## 0.2.0
 **12-02-2015**
