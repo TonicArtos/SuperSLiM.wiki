@@ -3,6 +3,7 @@
 - Staggered grid section layout.
 - Scroll indicator support.
 - Item decorators.
+- Data change animations.
 
 ## At some time
 *Basically a bunch of good ideas. Submit feature requests to the bug tracker to get things in here.*
