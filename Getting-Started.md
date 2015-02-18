@@ -40,8 +40,10 @@ public void onViewCreated(View view, Bundle savedInstanceState) {
     SectionLayoutManager linear = new LinearSectionLayoutManager(lm);
 
     // Create a grid section layout with a reflexive number of columns.
-    SectionLayoutManager grid = new GridSectionLayoutManager(lm, getActivity());
-    grid.setColumnMinimumWidth((int) getResources().getDimension(R.dimen.grid_column_width));
+    SectionLayoutManager grid = 
+        new GridSectionLayoutManager(lm, getActivity());
+    grid.setColumnMinimumWidth(
+        (int) getResources().getDimension(R.dimen.grid_column_width));
 
     // Register section layouts against an id to be referenced in content views.
     lm.registerSectionLayoutManager(0, linear);
@@ -69,8 +71,9 @@ public void onBindViewHolder(ViewHolder holder, int position) {
     // Must match an id registered for a SectionLayoutManager.
     params.layoutId = item.layoutId; 
 
-    // Position of the first item in the section. This doesn't have to be a header.
-    // However, if an item is a header, it must then be the first item in a section.
+    // Position of the first item in the section. This doesn't have to be
+    // a header. However, if an item is a header, it must then be the
+    // first item in a section.
     params.setFirstPosition(item.sectionFirstPosition);
     holder.setLayoutParams(params);
 }
