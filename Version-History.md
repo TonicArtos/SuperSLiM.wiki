@@ -1,8 +1,10 @@
-Refer to the commit log for a detailed change-log. This document gives a high level overview of the changes made in each version released.
-
 Changes are listed on day they were made publicly available after the last tagged version. It can be read that anything below a tag title are the changes included in that tag.
 
 ## HEAD
+## 0.2.1
+**18-02-2015**
+- Fix NPE for sections without headers. [#27](../issues/27).
+
 ## 0.2.1
 **17-02-2015**
 - Add methods required for infinite scrolling. [#22](../issues/22).
