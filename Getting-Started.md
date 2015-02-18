@@ -81,7 +81,7 @@ It is important to note that setting the *layout id* and *first position* of eac
 As shown here with the section headers, you can embed any configuration using [XML attributes](Content View Attributes and Parameters) rather than using LayoutParams directly:
 ```xml
 <!-- TextView as a section header. -->
-<!-- Make sure to add android:textDirection="locale" to support RTL languages. -->
+<!-- Add android:textDirection="locale" to support RTL languages. -->
 <TextView
     android:id="@+id/text"
     xmlns:android="http://schemas.android.com/apk/res/android"
@@ -101,12 +101,13 @@ Make sure you have the right number of view types, and be sure to inflate the he
 ```java
 @Override
 public int getItemViewType(int position) {
-    return mItems.get(position).isHeader ? VIEW_TYPE_HEADER : VIEW_TYPE_CONTENT;
+    return mItems.get(position).isHeader ? 
+        VIEW_TYPE_HEADER : VIEW_TYPE_CONTENT;
 }
 
 @Override
 public ViewHolder onCreateViewHolder(ViewGroup parent, int viewType) {
-    final LayoutInflater inflater = LayoutInflater.from(parent.getContext());
+    LayoutInflater inflater = LayoutInflater.from(parent.getContext());
     View view;
     if (viewType == VIEW_TYPE_HEADER) {
         view = inflator.inflate(R.layout.header_item, parent, false);
