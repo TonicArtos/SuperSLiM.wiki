@@ -45,12 +45,13 @@ public void onViewCreated(View view, Bundle savedInstanceState) {
     grid.setColumnMinimumWidth(
         (int) getResources().getDimension(R.dimen.grid_column_width));
 
-    // Register section layouts against an id to be referenced in content views.
+    // Register section layouts with an id to be referenced in item views.
     lm.registerSectionLayoutManager(0, linear);
     lm.registerSectionLayoutManager(1, grid);
 
     // Add layout manager to recycler view.
-    RecyclerView recyclerView = (RecyclerView) view.findViewById(R.id.recycler_view);
+    RecyclerView recyclerView = 
+        (RecyclerView) view.findViewById(R.id.recycler_view);
     recyclerView.setLayoutManager(lm);
     recyclerView.setAdapter(mAdapter);
 }
