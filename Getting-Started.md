@@ -45,7 +45,7 @@ public void onViewCreated(View view, Bundle savedInstanceState) {
     grid.setColumnMinimumWidth(
         (int) getResources().getDimension(R.dimen.grid_column_width));
 
-    // Register section layouts with an id to be referenced in item views.
+    // Register section layouts with id to be referenced in item views.
     lm.registerSectionLayoutManager(0, linear);
     lm.registerSectionLayoutManager(1, grid);
 
@@ -72,8 +72,8 @@ public void onBindViewHolder(ViewHolder holder, int position) {
     // Must match an id registered for a SectionLayoutManager.
     params.layoutId = item.layoutId; 
 
-    // Position of the first item in the section. This doesn't have to be
-    // a header. However, if an item is a header, it must then be the
+    // Position of the first item in the section. This doesn't have to
+    // be a header. However, if an item is a header, it must then be the
     // first item in a section.
     params.setFirstPosition(item.sectionFirstPosition);
     holder.setLayoutParams(params);
