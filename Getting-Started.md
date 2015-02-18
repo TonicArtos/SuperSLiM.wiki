@@ -120,4 +120,6 @@ public ViewHolder onCreateViewHolder(ViewGroup parent, int viewType) {
     }
     return new ViewHolder(view);
 }
+
+Read the [User's Guide](User's Guide) for more information.
 ```
