@@ -1,7 +1,6 @@
 ## Now
 *Things here are a high priority.*
 - Staggered grid section layout.
-- Scroll indicator support.
 - Item decorators.
 - Data change animations.
 
