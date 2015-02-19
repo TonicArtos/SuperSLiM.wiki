@@ -1,6 +1,14 @@
 Changes are listed on day they were made publicly available after the last tagged version. It can be read that anything below a tag title are the changes included in that tag.
 
 ## HEAD
+**19-02-2015**
+- Add scroll indicator. [#14](../issues/14)
+- Change layoutId to sectionManager. [#28](../issures/28)
+
+## 0.2.3
+**19-02-2015**
+- Fix jump to inline header on scroll. [#31](../issues/31).
+
 ## 0.2.2
 **18-02-2015**
 - Fix NPE for sections without headers. [#27](../issues/27).
