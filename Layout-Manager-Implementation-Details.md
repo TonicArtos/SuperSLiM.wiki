@@ -1,8 +1,14 @@
 Details on the implementation of LayoutManager.
-## Contents
-- [Scrolling](#scrolling)
+
+### Contents
 - [Layout](#layout)
+- [Scrolling](#scrolling)
 - [Scroll indicator](#scroll-indicator)
+---
+
+## Layout
+
+### How headers are positioned
 
 ## Scrolling
 A user scroll is interpreted as either a movement towards `start` (Direction.START), or towards `end` (Direction.END). This movement is given as a value `dy`, and is the user requested displacement. The actual scroll is the computed value `delta`, governed by the relationship `0 <= delta <= dy`.
@@ -32,8 +38,17 @@ If a SLM returns with a value before the scrolls leading edge then it may be tha
 #### Trailing edge
 The trailing edge is resolved after the scroll translation is applied. This means the SLM for the last section is expected to trim (remove and recycle) views wholly after the trailing edge. In this case the trailing edge is computed as `height` for a scroll towards `start`, or `0` for a scroll towards `end`. The trim result is a boolean indicating if any views remain in the section, if none do, we trim the next section.
 
-## Layout
-
-### How headers are positioned
-
 ## Scroll indicator
+The scroll indicator is an optional display mode toggled in the recycler view. Layout manager supports two versions of the scroll indicator, a smooth version and a plain version.
+
+The scroll indicator is positioned and sized using three values, offset, extent, and range. Offset is the distance, in terms of range, from the top of the scroll display area. Extent is the length of the scroll indicator in terms of range. Range is the number of steps along the allotted length of the scroll indicator area.
+
+### Plain
+The plain version is an option in performance constrained situations. There is a slight complication handling headers, but otherwise it is simple. The offset is the position of the first item. The extent is the number of views currently displayed. The range is the total number of items.
+
+### Smooth
+The smooth version still uses item positions, but adds fractional amounts as the user scrolls past items. The extent is computed as the number of views displayed, minus the fractional amounts off-screen. SLMs on the top and bottom edges of the screen are also queried to determine any items that are not displayed, but should still be counted as present.
+
+As the computation methods return integers, the values are normalised to the recycler view height so as to not lose any accuracy.
+
+This approach gives a very smooth and accurate scroll indicator.
