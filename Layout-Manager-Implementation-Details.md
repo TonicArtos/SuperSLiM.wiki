@@ -4,6 +4,7 @@ Details on the implementation of LayoutManager.
 - [Layout](#layout)
 - [Scrolling](#scrolling)
 - [Scroll indicator](#scroll-indicator)
+
 ---
 
 ## Layout
