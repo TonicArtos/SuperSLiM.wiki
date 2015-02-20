@@ -2,6 +2,12 @@ Changes are listed on day they were made publicly available after the last tagge
 
 ## master
 ### HEAD
+
+## early_release 3
+### 0.3.0
+**20-02-2015**
+- Fix layout corruption on fling. [#35](../issues/35)
+
 **19-02-2015**
 - Add scroll indicator. [#14](../issues/14)
 - Change layoutId to sectionManager. [#28](../issures/28)
