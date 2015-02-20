@@ -30,7 +30,7 @@ While you can do all your configuration using layout parameters, for many featur
     app:slm_section_headerMarginStart="56dip"
 />
 ```
-Should you wish to update your layout parameters for any items in your adapter, you must notify recycler view of the data change.
+Should you wish to update your layout parameters for any items in your adapter, you must notify recycler view of the data change:
 ```java
 public void updateItemConfiguration(int position) {
     /** do something that changes items layout parameters **/
@@ -44,7 +44,7 @@ A [reference](Attributes-and-Parameters-Reference) is available with the complet
 See the [complete documentation](Layout Manager Implementation Details) for implementation details.
 
 ## Section layout managers (SLM)
-Section layout managers are responsible for the layout of non-header items in each section. Each SLM is registered to an id with the layout manager.
+Section layout managers are responsible for the layout of non-header items in each section. Each SLM is registered to an id with the layout manager:
 ```java
 LayoutManager lm = new LayoutManager();
 
