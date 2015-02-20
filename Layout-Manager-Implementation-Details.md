@@ -47,6 +47,7 @@ The scroll indicator is positioned and sized using three values, offset, extent,
 The plain version is an option in performance constrained situations. There is a slight complication handling headers, but otherwise it is simple. The offset is the position of the first item. The extent is the number of views currently displayed. The range is the total number of items.
 
 ### Smooth
+*default*  
 The smooth version still uses item positions, but adds fractional amounts as the user scrolls past items. The extent is computed as the number of views displayed, minus the fractional amounts off-screen. SLMs on the top and bottom edges of the screen are also queried to determine any items that are not displayed, but should still be counted as present.
 
 As the computation methods return integers, the values are normalised to the recycler view height so as to not lose any accuracy.
