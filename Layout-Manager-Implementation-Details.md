@@ -1,4 +1,8 @@
 Details on the implementation of LayoutManager.
+## Contents
+- [Scrolling](#scrolling)
+- [Layout](#layout)
+- [Scroll indicator](#scroll-indicator)
 
 ## Scrolling
 A user scroll is interpreted as either a movement towards `start` (Direction.START), or towards `end` (Direction.END). This movement is given as a value `dy`, and is the user requested displacement. The actual scroll is the computed value `delta`, governed by the relationship `0 <= delta <= dy`.
@@ -31,3 +35,5 @@ The trailing edge is resolved after the scroll translation is applied. This mean
 ## Layout
 
 ### How headers are positioned
+
+## Scroll indicator
