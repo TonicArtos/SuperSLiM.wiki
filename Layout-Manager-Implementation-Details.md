@@ -16,7 +16,7 @@ Once `delta` is computed we just apply it to all the child views.
 It is assumed that, unless sections intersect the top or bottom edges of the recycler view, sections do not adjust the display of member items. This assumption allows for the translation of views belonging to these sections without interaction from the section's SLM.
 
 #### Headers
-Headers only need to be updated for sections that intersect the leading edge. See [how headers are positioned](how-headers-are-positioned).
+Headers only need to be updated for sections that intersect the leading edge. See [how headers are positioned](#how-headers-are-positioned).
 
 #### Leading edge
 To help with computing the scroll delta, the leading edge is computed as either `0 - dy` for a scroll towards `start`, or `height + dy` for a scroll towards `end`.
