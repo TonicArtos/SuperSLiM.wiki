@@ -70,7 +70,7 @@ public void onBindViewHolder(ViewHolder holder, int position) {
     final LayoutParams params = holder.getLayoutParams();
 
     // Must match an id registered for a SectionLayoutManager.
-    params.layoutId = item.layoutId; 
+    params.sectionManager = item.sectionManager; 
 
     // Position of the first item in the section. This doesn't have to
     // be a header. However, if an item is a header, it must then be the
