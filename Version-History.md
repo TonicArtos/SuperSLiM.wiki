@@ -5,6 +5,9 @@ Snapshots against the next version are often released after finishing major feat
 ## master
 ### HEAD
 **27-02-2015**
+- Simpler initialisation.
+- Configuration of SLMs through layout params and xml.
+- Support for layout params and xml attrs for custom SLMs.
 - Support margins.
 
 **26-02-2015**
