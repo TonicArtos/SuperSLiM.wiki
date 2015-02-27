@@ -5,6 +5,7 @@ Snapshots against the next version are often released after finishing major feat
 ## master
 ### HEAD
 ## early_release_4
+### v0.4.0
 **27-02-2015**
 - Simpler initialisation.
 - Configuration of SLMs through layout params and xml.
