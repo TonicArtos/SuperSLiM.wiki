@@ -82,7 +82,7 @@ public void onBindViewHolder(ViewHolder holder, int position) {
 
 It is important to note that setting the *section manager* and *first position* of each section is **required** for all views provided by the adapter.
 
-As shown here with the section headers, you can embed any configuration using [XML attributes](Content View Attributes and Parameters) rather than using LayoutParams directly:
+As shown here with the section headers, you can embed any configuration using [XML attributes](Attributes-and-Parameters-Reference) rather than using LayoutParams directly:
 ```xml
 <!-- TextView as a section header. -->
 <!-- Add android:textDirection="locale" to support RTL languages. -->
