@@ -34,25 +34,10 @@ Create your recycler views in the usual way, create a LayoutManager, register on
 public void onViewCreated(View view, Bundle savedInstanceState) {
     super.onViewCreated(view, savedInstanceState);
 
-    LayoutManager lm = new LayoutManager();
-
-    // Create a linear section layout.
-    SectionLayoutManager linear = new LinearSectionLayoutManager(lm);
-
-    // Create a grid section layout with a reflexive number of columns.
-    SectionLayoutManager grid = 
-        new GridSectionLayoutManager(lm, getActivity());
-    grid.setColumnMinimumWidth(
-        (int) getResources().getDimension(R.dimen.grid_column_width));
-
-    // Register section layouts with id to be referenced in item views.
-    lm.registerSectionLayoutManager(0, linear);
-    lm.registerSectionLayoutManager(1, grid);
-
     // Add layout manager to recycler view.
     RecyclerView recyclerView = 
         (RecyclerView) view.findViewById(R.id.recycler_view);
-    recyclerView.setLayoutManager(lm);
+    recyclerView.setLayoutManager(new LayoutManager(getActivity()));
     recyclerView.setAdapter(mAdapter);
 }
 ```
@@ -69,8 +54,7 @@ public void onBindViewHolder(ViewHolder holder, int position) {
     /** Embed section configuration. **/
     final LayoutParams params = holder.getLayoutParams();
 
-    // Must match an id registered for a SectionLayoutManager.
-    params.sectionManager = item.sectionManager; 
+    params.setSlm(LinearSLM.ID); 
 
     // Position of the first item in the section. This doesn't have to
     // be a header. However, if an item is a header, it must then be the
