@@ -2,6 +2,11 @@ Changes are listed on day they were made publicly available after the last tagge
 
 ## master
 ### HEAD
+**26-02-2015**
+- New layout implementation.
+
+**25-02-2015**
+- New scroll implementation.
 
 ## early_release 3
 ### 0.3.0
