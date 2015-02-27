@@ -4,6 +4,9 @@ Snapshots against the next version are often released after finishing major feat
 
 ## master
 ### HEAD
+**27-02-2015**
+- Support margins.
+
 **26-02-2015**
 - New layout implementation.
 
