@@ -18,6 +18,7 @@ Snapshots against the next version are often released after finishing major feat
 **25-02-2015**
 - New scroll implementation.
 
+## early_release_3
 ### 0.3.0
 **20-02-2015**
 - Fix layout corruption on fling. [#35](../issues/35)
