@@ -54,14 +54,11 @@ public void onBindViewHolder(ViewHolder holder, int position) {
     /** Embed section configuration. **/
     final LayoutParams params = holder.getLayoutParams();
 
-    // Only required for the first item in a section.
     params.setSlm(LinearSLM.ID); 
 
     // Position of the first item in the section. This doesn't have to
     // be a header. However, if an item is a header, it must then be the
     // first item in a section.
-    //
-    // This parameter must be set on all items.
     params.setFirstPosition(item.sectionFirstPosition);
     holder.setLayoutParams(params);
 }
