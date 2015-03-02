@@ -4,7 +4,13 @@ Snapshots against the next version are often released after finishing major feat
 
 ## master
 ### HEAD
+**02-03-2015**
+- Fixed requirement that SLM be referenced on all items.
+Now only required on first item in section.
 ## early_release_4
+### v0.4.1
+**02-03-2015**
+- Fixed smooth scrolling to sticky header.
 ### v0.4.0
 **27-02-2015**
 - Simpler initialisation.
