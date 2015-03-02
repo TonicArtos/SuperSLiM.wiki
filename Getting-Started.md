@@ -61,7 +61,7 @@ public void onBindViewHolder(ViewHolder holder, int position) {
     // be a header. However, if an item is a header, it must then be the
     // first item in a section.
     //
-    // This field must be set on all items.
+    // This parameter must be set on all items.
     params.setFirstPosition(item.sectionFirstPosition);
     holder.setLayoutParams(params);
 }
