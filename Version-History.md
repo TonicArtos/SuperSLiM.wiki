@@ -5,6 +5,7 @@ Snapshots against the next version are often released after finishing major feat
 ## master
 ### HEAD
 **03-03-2015**  
+- Layout direction support for grid layout and item decorators.
 - Item decorators. While you can always use any item decorator you wish, SuperSLiM provides an ItemDecorator subclass that can selectively decorate items by section, position, and section layout manager. They can also target the edges, left, top, right, and bottom, and whether they are internal or external edges. There are a few other options too.
 
 **02-03-2015**  
