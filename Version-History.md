@@ -5,8 +5,8 @@ Snapshots against the next version are often released after finishing major feat
 ## master
 ### HEAD
 **02-03-2015**  
-- Fix stuttering in attr name. `slm_section_sectionManager` is now `slm_section_layoutManager`. [#46]{../issues/46}.
-- Fix requirement that SLM be referenced on all items. Now only required on first item in section. [#42]{../issues/42}
+- Fix stuttering in attr name. `slm_section_sectionManager` is now `slm_section_layoutManager`. [#46](../issues/46).
+- Fix requirement that SLM be referenced on all items. Now only required on first item in section. [#42](../issues/42).
 
 ## early_release_4
 ### v0.4.3
