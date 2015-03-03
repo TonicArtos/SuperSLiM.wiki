@@ -1,7 +1,8 @@
 ## Now
+*Issues in the [tracker](../issues/)*
+
 *Things here are a high priority.*
 - Staggered grid section layout.
-- Item decorators.
 - Data change animations.
 
 ## At some time
@@ -21,7 +22,6 @@ This is the pre- and post- layout passes and will require API changes for Sectio
 
 ## Documentation priorities
 *Other documentation will be written, but these are important for now.*
-- [User's guide](User's Guide)
 - [Guide](Section Layout Manager Reference) to implementing a SectionLayoutManager.
 - Layout manager implementation documentation
 
