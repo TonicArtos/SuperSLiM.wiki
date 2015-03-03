@@ -5,12 +5,18 @@ Snapshots against the next version are often released after finishing major feat
 ## master
 ### HEAD
 **02-03-2015**  
-- Fixed requirement that SLM be referenced on all items. Now only required on first item in section.
+- Fix stuttering in attr name. `slm_section_sectionManager` is now `slm_section_layoutManager`. [#46]{../issues/46}.
+- Fix requirement that SLM be referenced on all items. Now only required on first item in section. [#42]{../issues/42}
 
 ## early_release_4
+### v0.4.3
+**03-03-2015**  
+- Fix layout requested position (orientation change) when content doesn't fill the recycler view. [#49]{../issues/49).
+- Fix scroll jumping if content doesn't fill the recycler view. [#47]{../issues/47).
+
 ### v0.4.1
 **02-03-2015**  
-- Fixed smooth scrolling to sticky header.
+- Fix smooth scrolling to sticky header.
 
 ### v0.4.0
 **27-02-2015**  
