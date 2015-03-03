@@ -6,6 +6,7 @@ Snapshots against the next version are often released after finishing major feat
 ### HEAD
 **03-03-2015**  
 - Item decorators. While you can always use any item decorator you wish, SuperSLiM provides an ItemDecorator subclass that can selectively decorate items by section, position, and section layout manager. They can also target the edges, left, top, right, and bottom, and whether they are internal or external edges. There are a few other options too.
+
 **02-03-2015**  
 - Fix stuttering in attr name. `slm_section_sectionManager` is now `slm_section_layoutManager`. [#46](../issues/46).
 - Fix requirement that SLM be referenced on all items. Now only required on first item in section. [#42](../issues/42).
