@@ -1,8 +1,8 @@
+*Release notes will be available from v0.5.0 onwards.
+
 Changes are listed on day they were made publicly available after the last tagged version. It can be read that anything below a tag title are the changes included in that tag.
 
 Snapshots against the next version are often released after finishing major features.
-
-Release notes will be available from v0.5.0 onwards.
 
 ## master
 ### HEAD
