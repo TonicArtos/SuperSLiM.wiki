@@ -2,6 +2,8 @@ Changes are listed on day they were made publicly available after the last tagge
 
 Snapshots against the next version are often released after finishing major features.
 
+Release notes will be available from v0.5.0 onwards.
+
 ## master
 ### HEAD
 **03-03-2015**  
