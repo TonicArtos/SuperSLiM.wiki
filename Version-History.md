@@ -13,6 +13,10 @@ Snapshots against the next version are often released after finishing major feat
 - Fix requirement that SLM be referenced on all items. Now only required on first item in section. [#42](../issues/42).
 
 ## early_release_4
+### v0.4.4
+**04-03-2015**  
+- Fix regression spamming onCreateViewHolder. #50.
+
 ### v0.4.3
 **03-03-2015**  
 - Fix layout requested position (orientation change) when content doesn't fill the recycler view. [#49](../issues/49).
