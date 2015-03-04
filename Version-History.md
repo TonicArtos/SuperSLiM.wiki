@@ -1,4 +1,4 @@
-*Release notes will be available from v0.5.0 onwards.
+*Release notes will be available from v0.5.0 onwards.*
 
 Changes are listed on day they were made publicly available after the last tagged version. It can be read that anything below a tag title are the changes included in that tag.
 
