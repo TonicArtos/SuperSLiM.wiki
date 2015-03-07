@@ -1,15 +1,30 @@
 **This document is a work in progress. It will be completed with the v0.5.0 release.**
 
 ## Release notes for v0.5.0
-You should read this if you are updating from v0.4.x to v0.5.x.
+Version 5 is becoming a major release with many far reaching changes.This document will incrementally include the changes as they are made, and will be finalised when the release is published.
 
-### Breaking changes
-##### Attribute name change
-The XML attribute `slm_section_sectionManager` has been changed to `slm_section_layoutManager`. This is just a string replace, but if you don't fix these lines SuperSLiM will default all your sections to use the linear SLM.
-
-### Non-breaking changes
-##### SLM referencing requirement
+### Changes to Layout Parameters and Attributes.
 The section layout manager no longer needs to be referenced on all items, SuperSLiM only looks for it on the first item of each section.
+
+##### XML attributes
+*`slm_section_sectionManager` → `slm_section_layoutManager`.*  
+Change made to scan better.
+
+*`slm_section_headerMarginStart` → `slm_section_marginStart`*  
+*`slm_section_headerMarginEnd` → `slm_section_marginEnd`*  
+This is a clarification of what these settings actually do. They are not margins for the header, but for the entire section, though headers do have special interaction with the section margins.
+
+*Removed `slm_section_firstPosition`*  
+This is no longer needed because the section start positions are now provided directly by the adapter.
+
+*Removed `slm_isHeader`*  
+This is no longer needed because whether an item is a header is now determined from the sections configuration.
+
+*`slm_headerDisplay`*  
+The behaviour of the flags for this attribute has been changed slightly. The absence of *line*, *start, and *end*, indicates the first section item is not a header.
+
+### Changes to SLM API
+SLMs no longer interact directly with the LayoutManager. Now section content is positioned in a virtual space which is translated to the final position by the LayoutManager, or a parent SLM if nested. 
 
 ### New features
 ##### Item decorations
