@@ -23,7 +23,7 @@ This is no longer needed because whether an item is a header is now determined f
 *`slm_headerDisplay`*  
 The behaviour of the flags for this attribute has been changed slightly. The absence of *line*, *start, and *end*, indicates the first section item is not a header.
 
-#### Caveats
+###### Caveats
 If you are writing your own SLM, custom XML attributes for SLMs can only be read if `slm_section_layoutManager` is set. This also applies to the GridSLM too. To be clear, this isn't a significant issue because section configuration is only loaded from the first item in the section, where `slm_section_layoutManager` should be set. This is only an issue if your custom layout wants to add new behaviours to section items which are configurable through XML attributes.
 
 ### Changes to SLM API
