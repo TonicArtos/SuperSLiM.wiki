@@ -26,8 +26,17 @@ The behaviour of the flags for this attribute has been changed slightly. The abs
 ###### Caveats
 If you are writing your own SLM, custom XML attributes for SLMs can only be read if `slm_section_layoutManager` is set. This also applies to the GridSLM too. To be clear, this isn't a significant issue because section configuration is only loaded from the first item in the section, where `slm_section_layoutManager` should be set. This is only an issue if your custom layout wants to add new behaviours to section items which are configurable through XML attributes.
 
+##### LayoutParams
+For the first item in a section, you can declare subsections by adding a list of positions for the start of each subsection:
+```java
+void setSubsections(List<Integer> subsectionFirstPositions);
+```
 ### Changes to SLM API
-SLMs no longer interact directly with the LayoutManager. Now section content is positioned in a virtual space which is translated to the final position by the LayoutManager, or a parent SLM if nested. 
+##### LayoutHelper
+SLMs no longer interact directly with the LayoutManager. A `LayoutHelper` is provides a virtual layout space so you don't have to worry about margins, headers or interactions with the greater layout. 
+
+##### Nested SLMs
+SuperSLiM also now has built in support for nested SLMs. Header handling has moved out of the LayoutManager into a SLM wrapper which is transparently applied to all SLMs. This means you don't have to worry about implementing header logic for nested SLMs. The SectionData record object also loads subsection configuration automatically. If your SLM has subsections, fillSubsections is called instead of the usual fill method. Helper methods are provided to make it easier to navigate past subsection 
 
 ### New features
 ##### Item decorations
