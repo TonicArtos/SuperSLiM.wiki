@@ -35,9 +35,11 @@ void setSubsections(List<Integer> subsectionFirstPositions);
 ##### LayoutHelper
 SLMs no longer interact directly with the LayoutManager. A `LayoutHelper` is provides a virtual layout space so you don't have to worry about margins, headers or interactions with the greater layout. 
 
-##### Nested SLMs
-SuperSLiM also now has built in support for nested SLMs. Header handling has moved out of the LayoutManager into a SLM wrapper which is transparently applied to all SLMs. This means you don't have to worry about implementing header logic for nested SLMs. The SectionData record object also loads subsection configuration automatically. If your SLM has subsections, fillSubsections is called instead of the usual fill method. Helper methods are provided to make it easier to navigate past subsection 
+##### Subsections
+SuperSLiM also now has built in support for subsections. Header handling has moved out of the LayoutManager into a SLM wrapper which is transparently applied to all SLMs. This means you don't have to worry about implementing header logic for subsections. The SectionData record object also loads subsection configuration automatically. If your SLM has subsections, fillSubsections is called instead of the usual fill method. Helper methods are provided to make it easier to navigate past subsection 
 
 ### New features
 ##### Item decorations
 An implementation of `ItemDecoration` is now available. With it you can easily add borders, underlines, padding, or anything else you fancy around your items and headers. See the [documentation]{Using the Item Decorator} on how to use it.
+##### Subsections
+You can now nest sections inside other sections.
