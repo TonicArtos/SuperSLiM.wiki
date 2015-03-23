@@ -1,4 +1,4 @@
-### Documentation
+### Quick Links
 
 **Version 0.4**  
 [Getting started](Getting started with version 0.4)  
