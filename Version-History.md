@@ -7,7 +7,7 @@ Snapshots against the next version are often released after finishing major feat
 ## master (development branch)
 ### HEAD
 **20-03-2015**  
-- New section API with subsection support.
+- New section API with subsection support. Substantial changes here, will be fully documented in the release notes.
 
 **03-03-2015**  
 - Layout direction support for grid layout and item decorators.
