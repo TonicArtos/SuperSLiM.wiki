@@ -1,3 +1,5 @@
+*This user guide is for version 0.4 only.*
+
 A summary of the functional SuperSLiM components and how to use them.
 ## Layout manager
 The layout manager organises your content into sections, to lay out each section a `SectionLayoutManager` (SLM) is used. Configuration of the layout manager and any SLMs is done through attributes or layout parameters provided by your views from a recycler view adapter.
