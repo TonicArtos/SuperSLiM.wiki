@@ -1,4 +1,4 @@
-# Getting started with version 0.4
+*These are instructions for version 0.4 only.*
 
 ## Adding to your project
 **Lastest Packaged Version**  
