@@ -9,7 +9,7 @@ An overview of the changes made in each version released. Read the [commit log](
 The current development focus and overall future of SuperSLiM.
 
 # Documentation
-**[Getting Started](v0.4.x Getting Started)**  
+**[Getting Started](v0.4 Getting Started)**  
 Instructions to get up and running with SuperSLiM.
 
 **[User's Guide](User's Guide)**  
