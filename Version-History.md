@@ -4,8 +4,11 @@ Changes are listed on day they were made publicly available after the last tagge
 
 Snapshots against the next version are often released after finishing major features.
 
-## master
+## master (development branch)
 ### HEAD
+**20-03-2015**  
+- New section API with subsection support.
+
 **03-03-2015**  
 - Layout direction support for grid layout and item decorators.
 - Item decorators. While you can always use any item decorator you wish, SuperSLiM provides an ItemDecorator subclass that can selectively decorate items by section, position, and section layout manager. They can also target the edges, left, top, right, and bottom, and whether they are internal or external edges. There are a few other options too.
@@ -14,7 +17,19 @@ Snapshots against the next version are often released after finishing major feat
 - Fix stuttering in attr name. `slm_section_sectionManager` is now `slm_section_layoutManager`. [#46](../issues/46).
 - Fix requirement that SLM be referenced on all items. Now only required on first item in section. [#42](../issues/42).
 
-## early_release_4
+## early_release_4 (current stable branch)
+### v0.4.7
+**17-03-2015**  
+- Fix NPE in compute scroll indicator. #62.
+
+### v0.4.6
+**16-03-2015**  
+- Fix scroll over section with 1 item. #60.
+
+### v0.4.5
+**06-03-2015**  
+- Fix scroll at content end with grid. #55.
+
 ### v0.4.4
 **04-03-2015**  
 - Fix regression spamming onCreateViewHolder. #50.
