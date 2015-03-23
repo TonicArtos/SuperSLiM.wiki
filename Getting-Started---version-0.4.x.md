@@ -1,7 +1,5 @@
-# Getting started
-These are the instructions for version 0.4.
+These are the instructions for version 0.4.x.
 
-SuperSLiM is easy to include in your project and to use.
 ## Adding to your project
 **Lastest Packaged Version**  
 [![Maven central version](https://maven-badges.herokuapp.com/maven-central/com.tonicartos/superslim/badge.svg?style=flat-square)](https://maven-badges.herokuapp.com/maven-central/com.tonicartos/superslim)
