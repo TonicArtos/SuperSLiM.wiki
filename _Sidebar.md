@@ -1,4 +1,4 @@
-### Quick Links
+### Important pages
 
 **Version 0.4**  
 [Getting started](Getting started with version 0.4)  
