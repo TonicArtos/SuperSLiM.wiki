@@ -1,4 +1,4 @@
-### Important pages
+### Pages by version
 
 **Version 0.4**  
 [Getting Started](Getting started with version 0.4)  
