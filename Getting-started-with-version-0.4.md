@@ -107,4 +107,4 @@ public ViewHolder onCreateViewHolder(ViewGroup parent, int viewType) {
 }
 ```
 
-Read the [User's Guide](User's Guide) for more information.
+Read the [User's Guide](User's guide for version 0.4) for more information.
