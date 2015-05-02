@@ -2,7 +2,7 @@
 *In Early Development*  
 [![Current release branch](https://img.shields.io/badge/current%20release%20branch-early__release__4-orange.svg?style=flat-square)](../tree/early_release_4)[![GitHub release](https://img.shields.io/github/release/tonicartos/superslim.svg?style=flat-square)](../releases/latest)[![GitHub issues](https://img.shields.io/github/issues/tonicartos/superslim.svg?style=flat-square)](../issues)  
 
-**Version History**  
+**[Version History](../blob/early_release_4/release-notes.md)**  
 See [release-notes.md](../blob/early_release_4/release-notes.md). Read the [commit log](../commits/master) for detailed changes.  
 
 **[Roadmap](Roadmap)**  
