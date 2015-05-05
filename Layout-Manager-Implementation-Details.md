@@ -1,3 +1,6 @@
+## Sorry, this is out-of-date and incomplete :(
+
+
 Details on the implementation of LayoutManager.
 
 ### Contents
