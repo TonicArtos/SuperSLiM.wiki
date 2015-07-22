@@ -1,3 +1,6 @@
+# Help support SuperSLiM
+This project will always be free! However, if you can help support my work on this library please visit the [Patreon campaign page](https://patreon/tonic) and become a patron by pledging a small donation. Thanks.
+
 # Project Status
 *In Early Development*  
 [![Current release branch](https://img.shields.io/badge/current%20release%20branch-early__release__4-orange.svg?style=flat-square)](../tree/early_release_4)[![GitHub release](https://img.shields.io/github/release/tonicartos/superslim.svg?style=flat-square)](../releases/latest)[![GitHub issues](https://img.shields.io/github/issues/tonicartos/superslim.svg?style=flat-square)](../issues)  
