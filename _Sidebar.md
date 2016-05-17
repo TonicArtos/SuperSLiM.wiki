@@ -5,12 +5,12 @@
 [User's Guide](User's guide for version 0.4)
 
 ##### version5 (WIP)
-*[Usage](Usage)*
+*[Usage](Usage)*  
 [Basic usage](A simple tutorial)
 [Advanced usage](All the cool things)
 [SuperSLiM and RxJava](Using SuperSLiM with RxJava)
 
-*[Implementation](Implementation index)*
+*[Implementation](Implementation index)*  
 [Glossary](Glossary)  
 [Library structure](Library structure)
 [The section graph](The section graph)
