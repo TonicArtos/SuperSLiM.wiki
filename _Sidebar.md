@@ -10,7 +10,7 @@
 [Advanced usage](All the cool things)
 [SuperSLiM and RxJava](Using SuperSLiM with RxJava)
 
-**Implementation Documentation**  
+**Developers documentation**  
 [Glossary](Glossary)  
 [Library structure](Library structure)
 [The section graph](The section graph)
