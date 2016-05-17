@@ -1,4 +1,6 @@
-## General RecyclerView
+This is a glossary of terms and concepts used within RecyclerView and SuperSLiM. This is the primary source of clarification if there is any confusion about any of these terms. Should anything here be wrong, it is of the highest priority to fix.
+
+## General
 ##### Change animation
 The recycler view's animation for changes in the data set. The initial conditions are set by the pre-layout pass, and the final state of each view change animation is given by the real-layout pass.
 
