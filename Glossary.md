@@ -1,4 +1,4 @@
-This is a glossary of terms and concepts used within RecyclerView and SuperSLiM. This is the primary source of clarification if there is any confusion about any of these terms. Should anything here be wrong, it is of the highest priority to fix.
+This is a glossary of terms and concepts used within RecyclerView and SuperSLiM. Reading this document can be considered a good introduction to understanding SuperSLiM, how it is implemented, and how it interacts with RecyclerView.
 
 ## General
 ##### Change animation
