@@ -12,7 +12,6 @@
 
 **Developers documentation**  
 [Glossary](Glossary)  
-[Library structure](Library structure)  
 [The section graph](The section graph)  
 [Tracking data changes](Tracking data changes)  
 [Configuration transformations](Configuration transformations)  
