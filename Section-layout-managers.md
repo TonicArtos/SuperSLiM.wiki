@@ -25,7 +25,7 @@ The cold layout is when there is no prior layout state; optionally there can be 
 ### Fill top
 Ths is for extending the displayed area above a section. It must attempt to fill requested vertical distance, `dy`, and possibly a padded area. If dy cannot be filled it is because there is no more content to fill the area. Also passed as parameters are the section data and current layout state.
 
-It is important to note that the origin is not necessarily the top of the section. Top records the present top of the section. It must be updated after each fill. Top is always a value between between 0 and padding. This interacts with overdraw, which is the area before top into which has been 'drawn'. As an example; for `LinearSlm` the real top of the section is 0 - top - overdraw, while the displayed top is 0 - top. There is second relationship between overdraw and top. overdraw > 0 if and only if top = padding.
+It is important to note that the origin is not necessarily the top of the section. Top records the present top of the section. It must be updated after each fill. Top is always a value between between 0 and padding. This interacts with overdraw, which is the area before top into which has been 'drawn'. As an example; for `LinearSlm` the real top of the section is 0 - top - overdraw, while the displayed top is 0 - top. There is second relationship between overdraw and top; `overdraw > 0 if and only if top = padding`.
 
 There are three possible scenarios for the fill op:
 
