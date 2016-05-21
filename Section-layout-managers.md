@@ -51,3 +51,7 @@ The top edge of the section is to be trimmed. Any items that are wholly before t
 
 ### Trim bottom
 Functionally the same as trim top, except it is trimming the bottom. Num views, and tail position should be updated, as well as any other affected properties.
+
+----
+
+[[https://github.com/TonicArtos/SuperSLiM/blob/version5/doc/section.png|alt=layout and fill notes]]
