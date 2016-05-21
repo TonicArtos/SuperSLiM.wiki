@@ -17,8 +17,15 @@ It is important to note that scrolling is a composite activity, and is not perfo
 ### Layout
 Layout always starts with the section anchor, the head position. The default value is -1, which means that it should be interpreted as 0 for any layout pass; interpretation differs for the trim and fill operations. The layout helper informs the Slm as to the constraints of the view, things like the width, height and other variables. The Slm uses the helper to query section items, and to add them to the recycler view. The section state functions as an analogue for the section. The layout state setups up the initial conditions of the layout, such as the head position. When the layout is finished, the layout state is used to record the new state. Head position should be unchanged, but tail position, number of views, and other state properties will have changed.
 
+### Padding
+Padding can be set on every section with the root section taking its padding from the recycler view. Padding is handled inside the layout helper as an offset to the layout origin. However, there are two complications. 1) Cold layout passes must fill the padded area. 2) fillTop must ensure it fills the padded area in addition to dy.
+
+The cold layout is when there is no prior layout state; optionally there can be a requested position. To achieve this the layout helper inserts a fillTop call immediately after each layout. This does not happen on layoutContent, only the top level call. The fillTop call must be careful to honour appearing and disappearing animations.
+
 ### Fill top
-Ths is for extending the displayed area above a section. It must fill at least the requested vertical distance, `dy`. If dy cannot be filled it is because there is no more content to fill the area. Also passed as parameters are the section data and current layout state.
+Ths is for extending the displayed area above a section. It must attempt to fill requested vertical distance, `dy`, and possibly a padded area. If dy cannot be filled it is because there is no more content to fill the area. Also passed as parameters are the section data and current layout state.
+
+It is important to note that the origin is not necessarily the top of the section. Top records the present top of the section. It must be updated after each fill. Top is always a value between between 0 and padding. This interacts with overdraw, which is the area before top into which has been 'drawn'. As an example; for `LinearSlm` the real top of the section is 0 - top - overdraw, while the displayed top is 0 - top. There is second relationship between overdraw and top. overdraw > 0 if and only if top = padding.
 
 There are three possible scenarios for the fill op:
 
@@ -28,7 +35,7 @@ There are three possible scenarios for the fill op:
 
 3. The section is not yet present, and so it is logically at the bottom of the content. The fill op should correctly interpret the default values of the layout state in this manner. The layout should then begin the fill op from the end of the content. Otherwise this is no different from case 2.
 
-The side effects of the fill op are two fold. Views representing content are indirectly attached to the recycler view through the layout helper. Also, the layout state is updated to reflect the actions taken. The properties should be updated with each fill op; `headPosition`, `numViews`, and `overdraw`. For this op, `tailPosition` should be untouched, except for case 3, where it should be set to the last item in the section.
+The side effects of the fill op are two fold. Views representing content are indirectly attached to the recycler view through the layout helper. Also, the layout state is updated to reflect the actions taken. The properties should be updated with each fill op; `headPosition`, `numViews`, `top`, and `overdraw`. For this op, `tailPosition` should be untouched, except for case 3, where it should be set to the last item in the section.
 
 ### Fill bottom
 This is the reverse of fill top. There are three different scenarios in to which the op enters.
