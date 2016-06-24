@@ -1,3 +1,5 @@
+# Superseded by [Trello page](https://trello.com/b/g3Wctuey)
+
 ## Changes planned for the next version - v0.5.0
 - Staggered grid section layout.
 - Data change animations.
