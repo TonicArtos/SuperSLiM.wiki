@@ -1,5 +1,5 @@
 # Help support SuperSLiM
-This project will always be free! However, if you can help support my work on this library please visit the [Patreon campaign page](https://patreon/tonic) and become a patron by pledging a small donation. Thanks.
+This project will always be free! However, if you can, please help support my work on this library by visiting the [Patreon campaign page](https://patreon/tonic) and pledge a small donation to be given on a per milestone basis. Thanks.
 
 # Project Status
 *In Early Development*  
