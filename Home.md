@@ -8,7 +8,7 @@ SuperSLiM encountered major design problems and so is currently undergoing a maj
 
 What is missing? Many things. Progress on SuperSLiM is tracked on [Trello](https://trello.com/b/g3Wctuey). There you can see planned features and requirements split into milestones, future and current, and track them as they move through the development pipeline.
 
-Documentation is slowly being written for Version5 in parallel with development. You can find these pages in the wiki sidebar under *version5 (WIP)*.
+Documentation is being written for Version5 in parallel with development. You can find these pages in the wiki sidebar under *version5 (WIP)*.
 
 ##### Version4
 [![Current release branch](https://img.shields.io/badge/current%20release%20branch-early__release__4-orange.svg?style=flat-square)](../tree/early_release_4)[![GitHub release](https://img.shields.io/github/release/tonicartos/superslim.svg?style=flat-square)](../releases/latest)[![GitHub issues](https://img.shields.io/github/issues/tonicartos/superslim.svg?style=flat-square)](../issues)  
